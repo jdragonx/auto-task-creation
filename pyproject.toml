@@ -1,0 +1,15 @@
+[project]
+name = "action-items-extractor"
+version = "0.1.0"
+description = "AI-powered system that extracts action items from meeting transcripts and creates tasks in Airtable"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "baml-py>=0.214.0",
+    "pycryptodome>=3.23.0",
+    "pypdf2>=3.0.1",
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "pyairtable>=2.3.0",
+    "python-dotenv>=1.0.0",
+]
